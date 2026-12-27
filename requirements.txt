@@ -1,0 +1,2 @@
+# FFmpeg must be installed on your system
+# Python 3.8+ required (uses built-in subprocess, os, glob)
