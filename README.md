@@ -1,4 +1,4 @@
-# Auto Reel Builder (v1.0)
+# Auto Reel Builder (v3.0)
 A lightweight, unlimited, open-source Python + FFmpeg tool that automatically merges multiple video clips into a 9:16 vertical Reel/Short with voiceover.
 
 ## Requirements
